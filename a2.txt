@@ -1,5 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 modified file 2 in master
 =======
 modified file2 in first
 >>>>>>> first
+=======
+file2
+>>>>>>> second

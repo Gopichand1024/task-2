@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 modified file3 in first
+=======
+file3
+>>>>>>> second
